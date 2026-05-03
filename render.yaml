@@ -1,0 +1,34 @@
+services:
+  # Static Site for LookingForward
+  - type: web
+    name: lookingforward
+    env: static
+    buildCommand: ""  # No build needed for static HTML
+    staticPublishPath: .
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /LookingForward.html
+      - type: rewrite
+        source: /splitpix
+        destination: /SplitPix.html
+      - type: rewrite
+        source: /directorpix
+        destination: /DirectorPix.html
+      - type: rewrite
+        source: /expandpix
+        destination: /ExpandPix.html
+      - type: rewrite
+        source: /relatorio
+        destination: /relatorio_lolla.html
+
+  # Static Site for SplitPix (separate service)
+  - type: web
+    name: splitpix
+    env: static
+    buildCommand: ""
+    staticPublishPath: .
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /SplitPix.html

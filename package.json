@@ -1,0 +1,16 @@
+{
+  "name": "lookingforward",
+  "version": "1.0.0",
+  "description": "AI Director Suite - LookingForward Project",
+  "main": "LookingForward.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": ["ai", "director", "creative", "tools"],
+  "author": "Kiko Costa",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
