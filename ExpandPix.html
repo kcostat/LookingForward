@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOOKING FORWARD | AI Studio</title>
+    <style>
+        :root {
+            --primary: #6366f1;
+            --secondary: #1e1b4b;
+            --accent: #a5b4fc;
+            --bg: #030014;
+            --glass: rgba(255, 255, 255, 0.03);
+            --text: #f8fafc;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        /* Video Background */
+        #bgVideo {
+            position: fixed;
+            right: 0;
+            bottom: 0;
+            min-width: 100%;
+            min-height: 100%;
+            z-index: -1;
+            opacity: 0.15;
+            filter: blur(10px);
+            object-fit: cover;
+        }
+
+        header {
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            background: linear-gradient(to right, #fff, var(--accent), #6366f1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -2px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .container {
+            width: 95%;
+            max-width: 1200px;
+            background: var(--glass);
+            backdrop-filter: blur(30px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 32px;
+            padding: 40px;
+            box-shadow: 0 0 80px rgba(0, 0, 0, 0.8);
+        }
+
+        /* Tabs */
+        .tabs {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding-bottom: 15px;
+            overflow-x: auto;
+        }
+
+        .tab {
+            padding: 12px 24px;
+            cursor: pointer;
+            color: #64748b;
+            border-radius: 12px;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            font-weight: 600;
+            white-space: nowrap;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid transparent;
+        }
+
+        .tab.active {
+            color: white;
+            background: rgba(99, 102, 241, 0.2);
+            border-color: rgba(99, 102, 241, 0.3);
+            box-shadow: 0 0 20px rgba(99, 102, 241, 0.1);
+        }
+
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.5s ease; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Grid System */
+        .grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 40px;
+        }
+
+        .section-box {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Inputs */
+        textarea, select, input[type="range"] {
+            width: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 18px;
+            color: white;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        textarea:focus { outline: none; border-color: var(--primary); background: rgba(0, 0, 0, 0.6); }
+
+        .drop-zone {
+            height: 350px;
+            border: 2px dashed rgba(99, 102, 241, 0.2);
+            border-radius: 24px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            background: rgba(255, 255, 255, 0.01);
+            transition: all 0.3s;
+        }
+
+        .drop-zone:hover { border-color: var(--accent); background: rgba(99, 102, 241, 0.05); }
+
+        /* Buttons */
+        .btn-main {
+            background: linear-gradient(135deg, var(--primary), #4338ca);
+            color: white;
+            border: none;
+            padding: 20px;
+            border-radius: 16px;
+            font-size: 1.1rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px -10px rgba(99, 102, 241, 0.5);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-main:hover { transform: translateY(-3px); box-shadow: 0 15px 40px -10px rgba(99, 102, 241, 0.8); }
+
+        /* Previews */
+        .preview-area {
+            width: 100%;
+            background: #000;
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 16/9;
+        }
+
+        .status-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 8px 16px;
+            border-radius: 30px;
+            font-size: 0.7rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .status-dot { width: 8px; height: 8px; background: #22c55e; border-radius: 50%; box-shadow: 0 0 10px #22c55e; }
+
+        @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <video autoplay muted loop id="bgVideo">
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-stars-in-the-deep-blue-sky-2308-large.mp4" type="video/mp4">
+    </video>
+
+    <header>
+        <h1>LOOKING FORWARD</h1>
+        <p style="color: #64748b; font-weight: 500; letter-spacing: 1px;">THE AI DIRECTOR SUITE</p>
+    </header>
+
+    <div class="container">
+        <div class="tabs">
+            <div class="tab active" onclick="switchTab('videoGen')">🎥 Image-to-Video</div>
+            <div class="tab" onclick="switchTab('imageGen')">🖼️ Criar Imagem (AI)</div>
+            <div class="tab" onclick="switchTab('lipSync')">👄 Lip-Sync / Diálogos</div>
+            <div class="tab" onclick="switchTab('imageAdjust')">📐 Ajustar Formato</div>
+        </div>
+
+        <!-- ABA: VIDEO GEN -->
+        <div id="videoGen" class="tab-content active">
+            <div class="grid">
+                <div class="section-box">
+                    <label>Cena de Origem</label>
+                    <div class="drop-zone" id="dropZone">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                            <polyline points="21 15 16 10 5 21"></polyline>
+                        </svg>
+                        <p style="margin-top: 15px; color: #64748b;">Arraste a foto ou clique para importar</p>
+                        <input type="file" id="fileInput" hidden>
+                    </div>
+                    
+                    <label>Direção de Movimento</label>
+                    <textarea id="promptInput" placeholder="Descreva a ação: ex. A câmera se aproxima lentamente enquanto as luzes piscam..."></textarea>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div>
+                            <label>Duração: <span id="durLabel">5s</span></label>
+                            <input type="range" min="1" max="15" value="5" oninput="document.getElementById('durLabel').innerText=this.value+'s'">
+                        </div>
+                        <div>
+                            <label>Framerate</label>
+                            <select>
+                                <option>24 FPS (Cinematic)</option>
+                                <option selected>30 FPS (Standard)</option>
+                                <option>60 FPS (High Motion)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="btn-main">Iniciar Renderização</button>
+                </div>
+                <div class="section-box">
+                    <label>Master Preview</label>
+                    <div class="preview-area">
+                        <div class="status-badge"><div class="status-dot"></div> ENGINE: READY</div>
+                        <p style="color: #334155; font-size: 0.9rem;">Pronto para gerar...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Outras abas simplificadas para manter o código limpo -->
+        <div id="imageGen" class="tab-content">
+            <div class="grid">
+                <div class="section-box">
+                    <label>Prompt da Imagem</label>
+                    <textarea placeholder="O que você quer ver hoje?"></textarea>
+                    <button class="btn-main">Gerar Imagem</button>
+                </div>
+                <div class="section-box">
+                    <label>Visualização</label>
+                    <div class="preview-area"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ABA: LIP SYNC -->
+        <div id="lipSync" class="tab-content">
+            <div class="grid">
+                <div class="section-box">
+                    <label>Configuração de Voz e Diálogo</label>
+                    
+                    <div class="audio-upload">
+                        <label style="font-size: 0.7rem;">Texto para Voz (IA)</label>
+                        <textarea id="speechText" placeholder="Digite o que o personagem deve falar..." style="height: 80px; margin-top: 5px;"></textarea>
+                        <button class="btn-main" style="margin-top: 10px; padding: 10px; font-size: 0.8rem; background: #4f46e5;">GERAR VOZ IA</button>
+                    </div>
+
+                    <div style="background: rgba(255,255,255,0.02); padding: 20px; border-radius: 16px; border: 1px solid rgba(255,255,255,0.05);">
+                        <label>🎚️ Mixer de Áudio</label>
+                        <div style="margin-top: 15px;">
+                            <label style="font-size: 0.6rem; color: #64748b;">Volume da Voz</label>
+                            <input type="range" min="0" max="100" value="80" style="accent-color: var(--primary);">
+                        </div>
+                        <div style="margin-top: 10px;">
+                            <label style="font-size: 0.6rem; color: #64748b;">Música de Fundo / Ambiente</label>
+                            <input type="range" min="0" max="100" value="40" style="accent-color: var(--accent);">
+                        </div>
+                    </div>
+
+                    <button class="btn-main" style="background: linear-gradient(135deg, #ef4444, #f59e0b);">RENDERIZAR LIP-SYNC FINAL</button>
+                </div>
+                <div class="section-box">
+                    <label>Master Preview (Audio + Vídeo)</label>
+                    <div class="preview-area">
+                        <p style="color: #334155;">Aguardando processamento...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ABA: AJUSTE -->
+        <div id="imageAdjust" class="tab-content">
+            <div class="grid">
+                <div class="section-box">
+                    <label>Formatos Sociais</label>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                        <button class="tab active">STORY (9:16)</button>
+                        <button class="tab">FEED (4:5)</button>
+                    </div>
+                    <div class="drop-zone">Arraste para ajustar</div>
+                </div>
+                <div class="section-box">
+                    <label>Editor de Corte</label>
+                    <div class="preview-area"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            event.currentTarget.classList.add('active');
+            document.getElementById(tabId).classList.add('active');
+        }
+    </script>
+</body>
+</html>

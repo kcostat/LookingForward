@@ -1,0 +1,10 @@
+=======================================================
+SUNO AUTO DOWNLOADER
+Destino: /Users/kikocostato/Music/Sound/Suno
+=======================================================
+
+⚠️  O Chrome vai abrir automaticamente
+   Não feche nem clique em nada durante o processo
+
+📡 Abrindo Suno...
+❌ Erro: HTTPConnectionPool(host='localhost', port=53663): Read timed out. (read timeout=120)

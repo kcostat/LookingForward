@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOOKING FORWARD | AI Director Suite</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Montserrat:wght@400;700;900&display=swap');
+
+        :root {
+            --neon-lime: #32ff7e;
+            --neon-yellow: #fff200;
+            --canva-pink: #ff00cc;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0a0a0a;
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* Glassmorphism Header */
+        header {
+            height: 100px;
+            background: rgba(0,0,0,0.8);
+            backdrop-filter: blur(20px);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 40px;
+            border-bottom: 1px solid var(--glass-border);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: 'Luckiest Guy', cursive;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            color: var(--neon-yellow);
+            text-shadow: 0 0 20px rgba(255, 242, 0, 0.5);
+            text-decoration: none;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav div {
+            cursor: pointer;
+            font-weight: 900;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            transition: all 0.3s;
+            padding: 10px 0;
+            color: #888;
+        }
+
+        nav div:hover, nav div.active {
+            color: var(--neon-lime);
+            text-shadow: 0 0 10px rgba(50, 255, 126, 0.5);
+        }
+
+        .container {
+            padding: 40px;
+            max-width: 1600px;
+            margin: 0 auto;
+            padding-bottom: 120px;
+        }
+
+        section {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section-title {
+            font-family: 'Luckiest Guy';
+            font-size: 3.5rem;
+            margin-bottom: 40px;
+            text-align: right;
+            color: white;
+            text-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+        }
+
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .display-box {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 30px;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(15px);
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+
+        .v-box { aspect-ratio: 9/16; }
+        .h-box { aspect-ratio: 16/9; }
+
+        .prompt-section {
+            background: var(--glass-bg);
+            border-radius: 30px;
+            padding: 30px;
+            border: 1px solid var(--glass-border);
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        textarea {
+            width: 100%;
+            height: 300px;
+            background: rgba(0,0,0,0.4);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            color: white;
+            padding: 20px;
+            font-family: 'Montserrat';
+            font-size: 1rem;
+            resize: none;
+            box-sizing: border-box;
+            outline: none;
+            transition: all 0.3s;
+        }
+
+        textarea:focus {
+            border-color: var(--neon-lime);
+            background: rgba(0,0,0,0.6);
+        }
+
+        .audio-input-btn {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            padding: 20px;
+            border-radius: 15px;
+            color: white;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.2s;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .audio-input-btn:hover {
+            background: var(--glass-border);
+            transform: translateY(-2px);
+            border-color: white;
+        }
+
+        .btn-action {
+            background: var(--canva-pink);
+            color: white;
+            font-family: 'Luckiest Guy';
+            font-size: 1.8rem;
+            height: 90px;
+            box-shadow: 0 10px 40px rgba(209, 97, 255, 0.4);
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-action:hover {
+            transform: scale(1.02);
+            filter: brightness(1.2);
+        }
+
+        .label-neon {
+            font-family: 'Luckiest Guy';
+            color: var(--neon-lime);
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        .style-preset {
+            padding: 10px 20px;
+            border-radius: 20px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid var(--glass-border);
+            cursor: pointer;
+            font-size: 0.8rem;
+            font-weight: 700;
+            transition: all 0.2s;
+        }
+
+        .style-preset:hover, .style-preset.active {
+            background: var(--neon-lime);
+            color: black;
+            border-color: var(--neon-lime);
+        }
+
+        .status-footer {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background: rgba(0,0,0,0.9);
+            backdrop-filter: blur(10px);
+            border-top: 1px solid var(--glass-border);
+            padding: 15px 40px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            z-index: 2000;
+            box-sizing: border-box;
+        }
+
+        .progress-container {
+            flex: 1;
+            height: 8px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        #progress-bar {
+            width: 0%;
+            height: 100%;
+            background: var(--neon-lime);
+            transition: width 0.3s;
+            box-shadow: 0 0 20px var(--neon-lime);
+        }
+
+        .play-button {
+            width: 80px;
+            height: 80px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid white;
+            cursor: pointer;
+        }
+
+        .play-button::after {
+            content: '';
+            border-top: 15px solid transparent;
+            border-bottom: 15px solid transparent;
+            border-left: 25px solid white;
+            margin-left: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">LOOKING FORWARD</a>
+        <nav>
+            <div class="active" data-target="i2v">WAN 2.1 (I2V)</div>
+            <div data-target="i2i">WILD XL (I2I)</div>
+            <div data-target="ltx">LTX-VIDEO</div>
+            <div data-target="lipsync">LIP SYNC</div>
+            <div data-target="seedance">SEEDANCE 2.0</div>
+            <div data-target="downloads">DOWNLOADS</div>
+            <div data-target="motion-lab">MOTION LAB</div>
+        </nav>
+    </header>
+
+    <div class="container">
+        
+        <!-- WAN 2.1 SECTION -->
+        <section id="i2v" style="display: block;">
+            <h2 class="section-title">CINEMATIC GENERATOR</h2>
+            <div class="main-grid">
+                <div class="display-box v-box" id="i2v-image-box">
+                    <div style="position: absolute; bottom: 20px; width: 100%; text-align: center;">
+                        <button id="btn-upload-i2v" class="audio-input-btn" style="width: 80%; margin: 0 auto; background: var(--neon-lime); color: black;">UPLOAD IMAGE</button>
+                    </div>
+                </div>
+                <div class="prompt-section">
+                    <h3 class="label-neon">STORYBOARD PROMPT</h3>
+                    <textarea id="prompt-i2v" placeholder="Describe the camera movement and scene action..."></textarea>
+                    
+                    <div>
+                        <h4 class="label-neon" style="font-size: 0.8rem; color: #888;">STYLE PRESETS</h4>
+                        <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px;">
+                            <div class="style-preset" data-style="melancholy atmosphere, moody lighting, cinematic film grain">MELANCHOLY</div>
+                            <div class="style-preset" data-style="Z-image turbo style, hyper dynamic, vibrant colors">Z-TURBO</div>
+                            <div class="style-preset" data-style="midjourney v6 realism, 8k, photorealistic">MJ-V1</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="controls-column">
+                    <div class="display-box v-box" id="i2v-preview" style="display: flex; align-items: center; justify-content: center;">
+                        <div class="play-button"></div>
+                    </div>
+                    <button id="btn-render-i2v" class="btn-action">ACTION & RENDER</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- WILD XL (I2I) SECTION -->
+        <section id="i2i">
+            <h2 class="section-title">IMAGE TRANSFORMATION</h2>
+            <div class="main-grid" style="grid-template-columns: 1fr 1fr 1fr;">
+                <div class="display-box h-box" id="i2i-input-box">
+                    <button id="btn-upload-i2i" class="audio-input-btn" style="position: absolute; bottom: 20px; left: 10%; width: 80%; background: var(--neon-yellow); color: black;">SOURCE IMAGE</button>
+                </div>
+                <div class="prompt-section">
+                    <h3 class="label-neon">RE-IMAGINE</h3>
+                    <textarea id="prompt-i2i" placeholder="Transform this image into..."></textarea>
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <span class="label-neon" style="font-size: 0.8rem;">STRENGTH</span>
+                        <input type="range" id="i2i-strength" min="0" max="1" step="0.1" value="0.7" style="flex: 1; accent-color: var(--neon-lime);">
+                    </div>
+                </div>
+                <div class="display-box h-box" id="i2i-preview">
+                    <button id="btn-render-i2i" class="btn-action" style="position: absolute; bottom: 20px; left: 10%; width: 80%;">RE-RENDER</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- LTX-VIDEO SECTION -->
+        <section id="ltx">
+            <h2 class="section-title">LTX AUDIO-VIDEO SYNC</h2>
+            <div class="main-grid">
+                <div class="display-box v-box" id="ltx-image-box">
+                    <button id="btn-upload-ltx-image" class="audio-input-btn" style="position: absolute; bottom: 20px; left: 10%; width: 80%; background: var(--neon-lime); color: black;">UPLOAD PHOTO</button>
+                </div>
+                <div class="prompt-section">
+                    <h3 class="label-neon">LTX PROMPT</h3>
+                    <textarea id="prompt-ltx" placeholder="Describe the synchronization..."></textarea>
+                    <button id="btn-upload-ltx-audio" class="audio-input-btn">UPLOAD AUDIO REFERENCE</button>
+                </div>
+                <div class="controls-column">
+                    <div class="display-box v-box" id="ltx-preview" style="display: flex; align-items: center; justify-content: center;">
+                         <div class="play-button"></div>
+                    </div>
+                    <button id="btn-render-ltx" class="btn-action">GENERATE LTX</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- LIP SYNC SECTION -->
+        <section id="lipsync">
+            <h2 class="section-title">LIP SYNC PRO</h2>
+            <div class="main-grid">
+                <div class="display-box v-box" id="lipsync-face-box">
+                    <button id="btn-upload-lipsync-face" class="audio-input-btn" style="position: absolute; bottom: 20px; left: 10%; width: 80%; background: var(--canva-pink);">UPLOAD FACE</button>
+                </div>
+                <div class="prompt-section">
+                    <h3 class="label-neon">AUDIO & SCRIPT</h3>
+                    <textarea id="lipsync-script" placeholder="Enter script or upload audio..."></textarea>
+                    <button id="btn-upload-lipsync-audio" class="audio-input-btn">UPLOAD VOICE AUDIO</button>
+                </div>
+                <div class="controls-column">
+                    <div class="display-box v-box" id="lipsync-preview" style="display: flex; align-items: center; justify-content: center;">
+                         <div class="play-button"></div>
+                    </div>
+                    <button id="btn-render-lipsync" class="btn-action" style="background: var(--neon-yellow); color: black; box-shadow: 0 0 30px rgba(255, 242, 0, 0.3);">SYNC & RENDER</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="motion-lab">
+            <h2 class="section-title">MOTION LAB</h2>
+            <div style="text-align: center; padding: 100px; background: var(--glass-bg); border-radius: 30px;">
+                <h3 class="label-neon">SYSTEM OFFLINE</h3>
+                <p>Advanced motion tracking tools are being calibrated.</p>
+            </div>
+        </section>
+
+        <!-- SEEDANCE 2.0 SECTION -->
+        <section id="seedance">
+            <h2 class="section-title">SEEDANCE 2.0 (FLF2V)</h2>
+            <div class="main-grid" style="grid-template-columns: 1fr 1fr 1fr 1fr;">
+                <div class="display-box v-box" id="seedance-start-box">
+                    <button id="btn-upload-seedance-start" class="audio-input-btn" style="position: absolute; bottom: 20px; left: 10%; width: 80%; background: var(--neon-lime); color: black;">START FRAME</button>
+                </div>
+                <div class="display-box v-box" id="seedance-end-box">
+                    <button id="btn-upload-seedance-end" class="audio-input-btn" style="position: absolute; bottom: 20px; left: 10%; width: 80%; background: var(--neon-yellow); color: black;">END FRAME</button>
+                </div>
+                <div class="prompt-section">
+                    <h3 class="label-neon">SEEDANCE PROMPT</h3>
+                    <textarea id="prompt-seedance" placeholder="Describe the magical transition..."></textarea>
+                    <div style="display: flex; flex-direction: column; gap: 10px;">
+                        <span class="label-neon" style="font-size: 0.8rem;">RESOLUTION: 1080p</span>
+                        <span class="label-neon" style="font-size: 0.8rem;">DURATION: 11s</span>
+                    </div>
+                </div>
+                <div class="controls-column">
+                    <div class="display-box v-box" id="seedance-preview" style="display: flex; align-items: center; justify-content: center;">
+                         <div class="play-button"></div>
+                    </div>
+                    <button id="btn-render-seedance" class="btn-action">GENERATE SEEDANCE</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- DOWNLOADS SECTION -->
+        <section id="downloads">
+            <h2 class="section-title">SYSTEM WORKSPACES</h2>
+            <div style="background: var(--glass-bg); border-radius: 30px; padding: 40px; border: 1px solid var(--glass-border);">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+                    <div>
+                        <h3 class="label-neon" style="font-size: 2rem; margin-bottom: 20px;">FLUX PACKAGE</h3>
+                        <p style="color: #888; margin-bottom: 30px;">Includes Flux Trainer, Diffusion Model, VAE, and Text Encoders (~30GB).</p>
+                        <div id="flux-status-list" style="display: flex; flex-direction: column; gap: 15px;">
+                            <!-- Status items will be injected here -->
+                        </div>
+                        <button id="btn-install-flux" class="btn-action" style="margin-top: 30px; height: 60px; font-size: 1.2rem; width: 100%;">INSTALL FLUX PACOTE</button>
+                    </div>
+                    <div>
+                        <h3 class="label-neon" style="font-size: 2rem; margin-bottom: 20px; color: var(--neon-yellow);">SEEDANCE PACKAGE</h3>
+                        <p style="color: #888; margin-bottom: 30px;">Includes Seedance 2.0 Custom Nodes for API integration.</p>
+                        <div id="seedance-status-list" style="display: flex; flex-direction: column; gap: 15px;">
+                            <!-- Status items will be injected here -->
+                        </div>
+                        <button id="btn-install-seedance" class="btn-action" style="margin-top: 30px; height: 60px; font-size: 1.2rem; width: 100%; background: var(--neon-yellow); color: black;">INSTALL SEEDANCE</button>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 60px; border-top: 1px solid var(--glass-border); padding-top: 40px;">
+                    <h3 class="label-neon" style="font-size: 2rem; margin-bottom: 20px; color: var(--canva-pink);">CREATIVE ASSETS</h3>
+                    <p style="color: #888; margin-bottom: 30px;">RealCartoon3D V14 Checkpoint & Detail Tweaker LoRA.</p>
+                    <div id="assets-status-list" style="display: flex; flex-direction: column; gap: 15px;">
+                        <!-- Status items will be injected here -->
+                    </div>
+                    <button id="btn-install-assets" class="btn-action" style="margin-top: 30px; height: 60px; font-size: 1.2rem; width: 100%; background: var(--canva-pink);">INSTALL ASSETS PACKAGE</button>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer class="status-footer">
+        <div class="label-neon" id="comfy-status" style="width: 250px;">SYSTEM READY</div>
+        <div class="progress-container">
+            <div id="progress-bar"></div>
+        </div>
+        <div style="font-size: 0.7rem; color: #555;">v2.3 DIRECTOR EDITION</div>
+    </footer>
+
+    <script>
+        const COMFY_URL = "http://127.0.0.1:8188";
+        let clientId = "LookingForward_" + Math.random().toString(36).substring(7);
+        
+        let state = {
+            i2v: { image: "" },
+            i2i: { image: "" },
+            ltx: { image: "", audio: "" },
+            lipsync: { image: "", audio: "" },
+            seedance: { start_image: "", end_image: "" }
+        };
+
+        const statusEl = document.getElementById('comfy-status');
+        const progressEl = document.getElementById('progress-bar');
+
+        document.addEventListener('DOMContentLoaded', () => {
+            initNavigation();
+            initWebsocket();
+            initUploadHandlers();
+            initPresets();
+            initActionButtons();
+            checkSystemStatus();
+            setInterval(checkDownloadProgress, 5000);
+        });
+
+        async function checkSystemStatus() {
+            try {
+                const resp = await fetch(`${COMFY_URL}/looking_forward/status`);
+                if (resp.ok) {
+                    const status = await resp.json();
+                    updateStatusUI(status);
+                    statusEl.innerText = "SYSTEM READY";
+                    statusEl.style.color = "var(--neon-blue)";
+                } else {
+                    throw new Error("API not ready");
+                }
+            } catch (err) {
+                statusEl.innerText = "DISCONNECTED";
+                statusEl.style.color = "red";
+            }
+        }
+
+        async function checkDownloadProgress() {
+            try {
+                const resp = await fetch(`${COMFY_URL}/looking_forward/progress`);
+                if (resp.ok) {
+                    const progress = await resp.json();
+                    updateProgressUI(progress);
+                }
+            } catch (err) {}
+        }
+
+        async function sendManagerAction(action, packageName = "") {
+            const prompt = {
+                "999": {
+                    "class_type": "LookingForwardManager",
+                    "inputs": { "action": action, "package_name": packageName }
+                }
+            };
+            try {
+                const resp = await fetch(`${COMFY_URL}/prompt`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ prompt, client_id: clientId })
+                });
+                return resp.ok;
+            } catch (err) { return false; }
+        }
+
+        function updateStatusUI(status) {
+            const fluxList = document.getElementById('flux-status-list');
+            const seedanceList = document.getElementById('seedance-status-list');
+            const assetsList = document.getElementById('assets-status-list');
+
+            const createItem = (id, name, isInstalled) => `
+                <div id="item-${id}" style="display: flex; flex-direction: column; gap: 8px; background: rgba(0,0,0,0.3); padding: 15px 20px; border-radius: 15px; border: 1px solid ${isInstalled ? 'rgba(0,255,0,0.1)' : 'rgba(255,255,255,0.05)'}">
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-size: 0.9rem; font-weight: 500;">${name}</span>
+                        <span class="status-badge" style="font-size: 0.7rem; padding: 4px 8px; border-radius: 10px; background: ${isInstalled ? 'rgba(0,255,0,0.2)' : 'rgba(255,68,68,0.2)'}; color: ${isInstalled ? '#00ff00' : '#ff4444'}">
+                            ${isInstalled ? '✓ INSTALADO' : '✗ AUSENTE'}
+                        </span>
+                    </div>
+                    <div class="progress-track" style="height: 4px; background: rgba(255,255,255,0.1); border-radius: 2px; overflow: hidden; display: ${isInstalled ? 'none' : 'block'}">
+                        <div class="progress-fill" style="width: 0%; height: 100%; background: var(--neon-blue); transition: width 0.3s ease;"></div>
+                    </div>
+                </div>
+            `;
+
+            fluxList.innerHTML = `
+                ${createItem('flux_node', 'Flux Trainer Node', status.nodes.flux_trainer)}
+                ${createItem('flux_model', 'Diffusion Model (Flux1-dev)', status.models['flux1-dev'])}
+                ${createItem('flux_vae', 'VAE (ae)', status.models.ae)}
+                ${createItem('flux_text', 'Text Encoders (L/T5)', status.models.t5xxl)}
+            `;
+
+            seedanceList.innerHTML = `
+                ${createItem('seedance_node', 'Seedance Custom Node', status.nodes.seedance)}
+            `;
+
+            assetsList.innerHTML = `
+                ${createItem('realcartoon', 'RealCartoon3D V14', status.models.realcartoon)}
+                ${createItem('detail_tweaker', 'Detail Tweaker LoRA', status.models.detail_tweaker)}
+            `;
+        }
+
+        function updateProgressUI(progress) {
+            for (const [name, data] of Object.entries(progress)) {
+                // Update specific item progress if it matches name (simplified matching)
+                const items = {
+                    'Flux Trainer Node': 'flux_node',
+                    'flux1-dev.safetensors': 'flux_model',
+                    'ae.safetensors': 'flux_vae',
+                    't5xxl_fp8_e4m3fn.safetensors': 'flux_text',
+                    'Seedance Node': 'seedance_node',
+                    'RealCartoon3D_V14.safetensors': 'realcartoon',
+                    'detail_tweaker_lora.safetensors': 'detail_tweaker'
+                };
+
+                const id = items[name];
+                if (id) {
+                    const el = document.getElementById(`item-${id}`);
+                    if (el) {
+                        const badge = el.querySelector('.status-badge');
+                        const bar = el.querySelector('.progress-fill');
+                        const track = el.querySelector('.progress-track');
+                        
+                        if (data.status === "Downloading..." || data.status === "Cloning...") {
+                            badge.innerText = "⬇ BAIXANDO...";
+                            badge.style.color = "var(--neon-blue)";
+                            badge.style.background = "rgba(0, 243, 255, 0.2)";
+                            track.style.display = "block";
+                            bar.style.width = data.progress + "%";
+                            statusEl.innerText = `BAIXANDO ${name.toUpperCase()}: ${data.progress}%`;
+                        } else if (data.status === "Done" || data.status === "Installed") {
+                            badge.innerText = "✓ INSTALADO";
+                            badge.style.color = "#00ff00";
+                            badge.style.background = "rgba(0, 255, 0, 0.2)";
+                            track.style.display = "none";
+                        }
+                    }
+                }
+            }
+        }
+
+        function initNavigation() {
+            const navItems = document.querySelectorAll('nav div');
+            const sections = document.querySelectorAll('section');
+            navItems.forEach(item => {
+                item.onclick = () => {
+                    const targetId = item.getAttribute('data-target');
+                    sections.forEach(s => s.style.display = 'none');
+                    document.getElementById(targetId).style.display = 'block';
+                    navItems.forEach(n => n.classList.remove('active'));
+                    item.classList.add('active');
+                };
+            });
+        }
+
+        let socket = null;
+        function initWebsocket() {
+            if (socket) socket.close();
+            socket = new WebSocket(`ws://${COMFY_URL.replace('http://', '')}/ws?clientId=${clientId}`);
+            
+            socket.onopen = () => {
+                console.log("Connected to ComfyUI WS");
+                checkSystemStatus();
+            };
+
+            socket.onmessage = (event) => {
+                const data = JSON.parse(event.data);
+                if (data.type === 'progress') {
+                    const percent = Math.round((data.data.value / data.data.max) * 100);
+                    statusEl.innerText = `PROCESSING: ${percent}%`;
+                    progressEl.style.width = `${percent}%`;
+                }
+                if (data.type === 'executing' && data.data.node === null) {
+                    statusEl.innerText = "COMPLETE! 🎉";
+                    progressEl.style.width = "100%";
+                    setTimeout(() => { 
+                        statusEl.innerText = "SYSTEM READY"; 
+                        progressEl.style.width = "0%";
+                    }, 3000);
+                }
+            };
+
+            socket.onerror = () => {
+                statusEl.innerText = "CONNECTION ERROR";
+                statusEl.style.color = "red";
+            };
+
+            socket.onclose = () => {
+                setTimeout(initWebsocket, 5000); // Auto-reconnect
+            };
+        }
+
+        async function uploadFile(file, type='image') {
+            const formData = new FormData();
+            formData.append(type, file);
+            statusEl.innerText = "UPLOADING...";
+            try {
+                const resp = await fetch(`${COMFY_URL}/upload/${type}`, { method: 'POST', body: formData });
+                const data = await resp.json();
+                statusEl.innerText = "UPLOAD DONE";
+                return data.name;
+            } catch (err) {
+                alert("ComfyUI Connection Failed!");
+                return null;
+            }
+        }
+
+        function initUploadHandlers() {
+            const setup = (btnId, boxId, stateKey, fileType) => {
+                const btn = document.getElementById(btnId);
+                if (!btn) return;
+                btn.onclick = () => {
+                    const input = document.createElement('input');
+                    input.type = 'file';
+                    input.onchange = async (e) => {
+                        const file = e.target.files[0];
+                        if (!file) return;
+                        const name = await uploadFile(file, fileType);
+                        if (name) {
+                            state[stateKey][fileType] = name;
+                            if (boxId) document.getElementById(boxId).style.backgroundImage = `url(${COMFY_URL}/view?filename=${name})`;
+                            if (fileType === 'audio') btn.innerText = "AUDIO: " + name;
+                        }
+                    };
+                    input.click();
+                };
+            };
+            setup('btn-upload-i2v', 'i2v-image-box', 'i2v', 'image');
+            setup('btn-upload-i2i', 'i2i-input-box', 'i2i', 'image');
+            setup('btn-upload-ltx-image', 'ltx-image-box', 'ltx', 'image');
+            setup('btn-upload-ltx-audio', null, 'ltx', 'audio');
+            setup('btn-upload-lipsync-face', 'lipsync-face-box', 'lipsync', 'image');
+            setup('btn-upload-lipsync-audio', null, 'lipsync', 'audio');
+            setup('btn-upload-seedance-start', 'seedance-start-box', 'seedance', 'image', 'start_image');
+            setup('btn-upload-seedance-end', 'seedance-end-box', 'seedance', 'image', 'end_image');
+        }
+
+        function setup(btnId, boxId, stateKey, fileType, stateSubKey = null) {
+            const btn = document.getElementById(btnId);
+            if (!btn) return;
+            btn.onclick = () => {
+                const input = document.createElement('input');
+                input.type = 'file';
+                input.onchange = async (e) => {
+                    const file = e.target.files[0];
+                    if (!file) return;
+                    const name = await uploadFile(file, fileType);
+                    if (name) {
+                        const key = stateSubKey || fileType;
+                        state[stateKey][key] = name;
+                        if (boxId) document.getElementById(boxId).style.backgroundImage = `url(${COMFY_URL}/view?filename=${name})`;
+                        if (fileType === 'audio') btn.innerText = "AUDIO: " + name;
+                    }
+                };
+                input.click();
+            };
+        }
+
+        function initPresets() {
+            document.querySelectorAll('.style-preset').forEach(p => {
+                p.onclick = () => {
+                    const area = document.getElementById('prompt-i2v');
+                    area.value = p.getAttribute('data-style') + ", " + area.value;
+                    document.querySelectorAll('.style-preset').forEach(x => x.classList.remove('active'));
+                    p.classList.add('active');
+                };
+            });
+        }
+
+        function initActionButtons() {
+            document.getElementById('btn-render-i2v').onclick = () => sendPrompt('i2v');
+            document.getElementById('btn-render-i2i').onclick = () => sendPrompt('i2i');
+            document.getElementById('btn-render-ltx').onclick = () => sendPrompt('ltx');
+            document.getElementById('btn-render-lipsync').onclick = () => sendPrompt('lipsync');
+            document.getElementById('btn-render-seedance').onclick = () => sendPrompt('seedance');
+            
+            document.getElementById('btn-install-flux').onclick = () => sendManagerAction("install_package", "FLUX_PACKAGE");
+            document.getElementById('btn-install-seedance').onclick = () => sendManagerAction("install_package", "SEEDANCE_PACKAGE");
+            document.getElementById('btn-install-assets').onclick = () => sendManagerAction("install_package", "ASSETS_PACKAGE");
+        }
+
+        async function sendPrompt(type) {
+            let prompt = {};
+            const inputDir = "/Users/kikocostato/ComfyUI/input/";
+
+            if (type === 'i2v') {
+                if (!state.i2v.image) return alert("Select image!");
+                const text = document.getElementById('prompt-i2v').value || "cinematic masterpiece";
+                prompt = {
+                    "3": { "class_type": "KSampler", "inputs": { "seed": Math.floor(Math.random()*1e9), "steps": 30, "cfg": 6, "sampler_name": "euler", "scheduler": "simple", "denoise": 1, "model": ["48", 0], "positive": ["186", 0], "negative": ["186", 1], "latent_image": ["186", 2] } },
+                    "6": { "class_type": "CLIPTextEncode", "inputs": { "text": text, "clip": ["38", 0] } },
+                    "37": { "class_type": "UNETLoader", "inputs": { "unet_name": "WAN2.1\\Wan2_1-I2V-14B-480P_fp8_e4m3fn.safetensors" } },
+                    "38": { "class_type": "CLIPLoader", "inputs": { "clip_name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors" } },
+                    "39": { "class_type": "VAELoader", "inputs": { "vae_name": "wan_2.1_vae.safetensors" } },
+                    "185": { "class_type": "LoadImage", "inputs": { "image": state.i2v.image } },
+                    "186": { "class_type": "WanImageToVideo", "inputs": { "width": 480, "height": 832, "length": 81, "start_image": ["185", 0], "positive": ["6", 0], "negative": ["125", 0], "vae": ["39", 0], "clip_vision_output": ["182", 0] } },
+                    "178": { "class_type": "VHS_VideoCombine", "inputs": { "images": ["184", 0], "format": "video/h264-mp4", "filename_prefix": "LF_I2V", "fps": 16, "save_output": true } },
+                    "184": { "class_type": "VAEDecodeTiled", "inputs": { "samples": ["3", 0], "vae": ["39", 0] } },
+                    "125": { "class_type": "ConditioningZeroOut", "inputs": { "conditioning": ["6", 0] } },
+                    "181": { "class_type": "CLIPVisionLoader", "inputs": { "clip_vision_name": "clip_vision_h.safetensors" } },
+                    "182": { "class_type": "CLIPVisionEncode", "inputs": { "clip_vision": ["181", 0], "image": ["185", 0] } },
+                    "48": { "class_type": "ModelSamplingSD3", "inputs": { "model": ["37", 0], "shift": 1.15 } }
+                };
+            }
+
+            if (type === 'i2i') {
+                if (!state.i2i.image) return alert("Select image!");
+                const text = document.getElementById('prompt-i2i').value || "masterpiece";
+                const strength = parseFloat(document.getElementById('i2i-strength').value);
+                prompt = {
+                    "3": { "class_type": "KSampler", "inputs": { "seed": Math.floor(Math.random()*1e9), "steps": 15, "cfg": 2, "sampler_name": "euler", "scheduler": "normal", "denoise": strength, "model": ["4", 0], "positive": ["6", 0], "negative": ["7", 0], "latent_image": ["12", 0] } },
+                    "4": { "class_type": "CheckpointLoaderSimple", "inputs": { "ckpt_name": "WildCardXLTURBO.safetensors" } },
+                    "6": { "class_type": "CLIPTextEncode", "inputs": { "text": text, "clip": ["4", 1] } },
+                    "7": { "class_type": "CLIPTextEncode", "inputs": { "text": "low quality", "clip": ["4", 1] } },
+                    "11": { "class_type": "LoadImage", "inputs": { "image": state.i2i.image } },
+                    "12": { "class_type": "VAEEncode", "inputs": { "pixels": ["11", 0], "vae": ["4", 2] } },
+                    "8": { "class_type": "VAEDecode", "inputs": { "samples": ["3", 0], "vae": ["4", 2] } },
+                    "9": { "class_type": "SaveImage", "inputs": { "images": ["8", 0] } }
+                };
+            }
+
+            if (type === 'ltx') {
+                if (!state.ltx.image) return alert("Select image!");
+                const text = document.getElementById('prompt-ltx').value || "cinematic video";
+                prompt = {
+                    "3940": { "class_type": "CheckpointLoader", "inputs": { "ckpt_name": "ltx-2.3-22b-dev.safetensors" } },
+                    "11": { "class_type": "LoadImage", "inputs": { "image": state.ltx.image } },
+                    "6": { "class_type": "CLIPTextEncode", "inputs": { "text": text, "clip": ["3940", 1] } },
+                    "7": { "class_type": "CLIPTextEncode", "inputs": { "text": "bad quality", "clip": ["3940", 1] } },
+                    "4010": { "class_type": "LTXVAudioVAELoader", "inputs": { "vae_name": "ltx-2.3-22b-dev.safetensors" } },
+                    "20": { "class_type": "VHS_VideoCombine", "inputs": { "images": ["4824", 0], "audio": ["4824", 1], "format": "video/h264-mp4", "filename_prefix": "LF_LTX" } }
+                };
+            }
+
+            if (type === 'lipsync') {
+                if (!state.lipsync.image || !state.lipsync.audio) return alert("Face & Audio required!");
+                prompt = {
+                    "1": { 
+                        "class_type": "LookingForwardLipSync", 
+                        "inputs": { 
+                            "video_path": inputDir + state.lipsync.image, 
+                            "audio_path": inputDir + state.lipsync.audio 
+                        } 
+                    }
+                };
+            }
+
+            if (type === 'seedance') {
+                if (!state.seedance.start_image || !state.seedance.end_image) return alert("Start & End images required!");
+                const text = document.getElementById('prompt-seedance').value || "cinematic transition";
+                prompt = {
+                    "1": {
+                        "inputs": {
+                            "model": "Seedance 2.0",
+                            "model.prompt": text,
+                            "model.resolution": "1080p",
+                            "model.ratio": "21:9",
+                            "model.duration": 11,
+                            "model.generate_audio": true,
+                            "seed": Math.floor(Math.random()*1e8),
+                            "watermark": false,
+                            "first_frame_asset_id": "",
+                            "last_frame_asset_id": "",
+                            "first_frame": ["3", 0],
+                            "last_frame": ["4", 0]
+                        },
+                        "class_type": "ByteDance2FirstLastFrameNode"
+                    },
+                    "2": {
+                        "inputs": {
+                            "filename_prefix": "video/Seedance2.0_flf2v",
+                            "format": "mp4",
+                            "codec": "auto",
+                            "video": ["1", 0]
+                        },
+                        "class_type": "SaveVideo"
+                    },
+                    "3": {
+                        "inputs": { "image": state.seedance.start_image },
+                        "class_type": "LoadImage"
+                    },
+                    "4": {
+                        "inputs": { "image": state.seedance.end_image },
+                        "class_type": "LoadImage"
+                    }
+                };
+            }
+
+            try {
+                const resp = await fetch(`${COMFY_URL}/prompt`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ prompt, client_id: clientId })
+                });
+                if (resp.ok) statusEl.innerText = "QUEUEING...";
+            } catch (err) {
+                alert("ComfyUI Connection Lost.");
+            }
+        }
+    </script>
+</body>
+</html>

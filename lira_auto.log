@@ -1,0 +1,1724 @@
+==================================================
+LIRA FOTOS - AnimateDiff Local
+==================================================
+✅ ComfyUI conectado!
+
+📁 10 pastas encontradas
+
+[1/10] LIRA MOVE 01
+  📸 Lira02.jpg
+  🎬 Lira REF 5.mp4
+  ⏳ Gerando... (pode demorar 2-5 min)
+  ✅ Concluído!
+  💾 lira_move_01_00001_.webp
+
+[2/10] LIRA MOVE 02
+  📸 Lira03.jpg
+  🎬 Lira REF 6.mp4
+  ⏳ Gerando... (pode demorar 2-5 min)
+  ✅ Concluído!
+  💾 lira_move_02_00001_.webp
+
+[3/10] LIRA MOVE 03
+  ⚠️  Sem vídeo — pulando
+
+[4/10] LIRA MOVE 04
+  📸 Lira05.jpg
+  🎬 Lira REF 7.mp4
+  ⏳ Gerando... (pode demorar 2-5 min)
+  ✅ Concluído!
+  💾 lira_move_04_00001_.webp
+
+[5/10] LIRA MOVE 05
+  📸 Lira06.jpg
+  🎬 Lira REF 8.mp4
+  ⏳ Gerando... (pode demorar 2-5 min)
+  ✅ Concluído!
+  💾 lira_move_05_00001_.webp
+
+[6/10] LIRA MOVE 06
+  📸 lira08.jpg
+  🎬 Lira REF 4 copy.mp4
+  ⏳ Gerando... (pode demorar 2-5 min)
+  ✅ Concluído!
+  💾 lira_move_06_00001_.webp
+
+[7/10] LIRA MOVE 07
+  📸 Lira07.jpg
+  🎬 Lira REF 4.mp4
+  ⏳ Gerando... (pode demorar 2-5 min)
+  ✅ Concluído!
+  💾 lira_move_07_00001_.webp
+
+[8/10] LIRA MOVE 08
+  📸 Lira07.jpg
+  🎬 Lira REF 3.mp4
+  ⏳ Gerando... (pode demorar 2-5 min)
+  ✅ Concluído!
+  💾 lira_move_08_00001_.webp
+
+[9/10] LIRA MOVE 09
+  📸 lira09.jpg
+  🎬 Lira REF.mp4
+  ⏳ Gerando... (pode demorar 2-5 min)
+  ✅ Concluído!
+  💾 lira_move_09_00001_.webp
+
+[10/10] LIRA MOVE 10
+  📸 Lira 05.jpg
+  🎬 Lira REF 3 copy.mp4
+  ⏳ Gerando... (pode demorar 2-5 min)
+  ✅ Concluído!
+  💾 lira_move_10_00001_.webp
+
+==================================================
+✅ Concluído! Resultados em:
+   /Users/kikocostato/Desktop/Lira Output
+==================================================
+] 80%|████████  | 16/20 [05:59<01:51, 27.78s/it] 85%|████████▌ | 17/20 [06:30<01:26, 28.79s/it] 90%|█████████ | 18/20 [06:53<00:53, 26.98s/it] 95%|█████████▌| 19/20 [07:17<00:26, 26.09s/it]100%|██████████| 20/20 [07:45<00:00, 26.66s/it]100%|██████████| 20/20 [07:45<00:00, 23.27s/it]
+Requested to load AutoencoderKL
+loaded completely;  159.56 MB loaded, full load: True
+Prompt executed in 494.54 seconds
+got prompt
+Prompt executed in 0.71 seconds
+got prompt
+Prompt executed in 0.69 seconds
+got prompt
+Prompt executed in 0.69 seconds
+got prompt
+Prompt executed in 0.70 seconds
+got prompt
+Prompt executed in 0.69 seconds
+got prompt
+Prompt executed in 0.68 seconds
+got prompt
+Prompt executed in 0.69 seconds
+got prompt
+Prompt executed in 0.69 seconds
+[DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[DEPRECATION WARNING] Detected import of deprecated legacy API: /extensions/core/groupNode.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui/components/buttonGroup.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui/components/button.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[ComfyUI-Manager] The ComfyRegistry cache update is still in progress, so an outdated cache is being used.
+FETCH DATA from: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json [DONE]
+FETCH DATA from: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/github-stats.json [DONE]
+FETCH DATA from: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/extras.json [DONE]
+FETCH DATA from: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/extension-node-map.json [DONE]
+  0%|          | 0.00/4.05M [00:00<?, ?B/s]  2%|▏         | 98.3k/4.05M [00:00<00:04, 959kB/s]  5%|▍         | 197k/4.05M [00:00<00:04, 863kB/s]   9%|▉         | 360k/4.05M [00:00<00:04, 900kB/s] 12%|█▏        | 492k/4.05M [00:00<00:03, 1.02MB/s] 15%|█▌        | 623k/4.05M [00:00<00:03, 1.08MB/s] 19%|█▉        | 786k/4.05M [00:00<00:03, 968kB/s]  23%|██▎       | 950k/4.05M [00:02<00:10, 287kB/s] 27%|██▋       | 1.08M/4.05M [00:02<00:08, 338kB/s] 30%|██▉       | 1.21M/4.05M [00:02<00:07, 380kB/s] 32%|███▏      | 1.31M/4.05M [00:02<00:07, 390kB/s] 36%|███▌      | 1.44M/4.05M [00:02<00:05, 499kB/s] 38%|███▊      | 1.54M/4.05M [00:03<00:04, 534kB/s] 42%|████▏     | 1.70M/4.05M [00:03<00:03, 668kB/s] 46%|████▌     | 1.87M/4.05M [00:03<00:02, 735kB/s] 48%|████▊     | 1.97M/4.05M [00:03<00:02, 770kB/s] 51%|█████     | 2.06M/4.05M [00:03<00:02, 750kB/s] 53%|█████▎    | 2.16M/4.05M [00:03<00:02, 770kB/s] 57%|█████▋    | 2.29M/4.05M [00:03<00:02, 846kB/s] 59%|█████▉    | 2.39M/4.05M [00:03<00:02, 800kB/s] 61%|██████▏   | 2.49M/4.05M [00:04<00:01, 808kB/s] 64%|██████▍   | 2.59M/4.05M [00:04<00:01, 793kB/s] 66%|██████▋   | 2.69M/4.05M [00:04<00:01, 722kB/s] 70%|███████   | 2.85M/4.05M [00:04<00:01, 913kB/s] 73%|███████▎  | 2.95M/4.05M [00:04<00:01, 919kB/s] 75%|███████▌  | 3.05M/4.05M [00:04<00:01, 903kB/s] 78%|███████▊  | 3.15M/4.05M [00:04<00:01, 856kB/s] 81%|████████  | 3.28M/4.05M [00:04<00:00, 918kB/s] 84%|████████▍ | 3.41M/4.05M [00:05<00:00, 918kB/s] 86%|████████▋ | 3.51M/4.05M [00:05<00:00, 927kB/s] 89%|████████▉ | 3.60M/4.05M [00:05<00:00, 933kB/s] 91%|█████████▏| 3.70M/4.05M [00:05<00:00, 802kB/s] 94%|█████████▎| 3.80M/4.05M [00:05<00:00, 529kB/s] 96%|█████████▌| 3.90M/4.05M [00:06<00:00, 516kB/s]100%|██████████| 4.05M/4.05M [00:06<00:00, 693kB/s]100%|██████████| 4.05M/4.05M [00:06<00:00, 658kB/s]
+Extracted zip file to /Users/kikocostato/ComfyUI/custom_nodes/rgthree-comfy
+Install: pip packages
+Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+
+[ComfyUI-Manager] Queued works are completed.
+{'install': 1}
+
+After restarting ComfyUI, please refresh the browser.
+
+Restarting... [Legacy Mode]
+
+
+Command: ['/opt/homebrew/opt/python@3.11/bin/python3.11', 'main.py', '--force-fp16']
+/opt/homebrew/Cellar/python@3.11/3.11.15/Frameworks/Python.framework/Versions/3.11/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+setup plugin alembic.autogenerate.schemas
+setup plugin alembic.autogenerate.tables
+setup plugin alembic.autogenerate.types
+setup plugin alembic.autogenerate.constraints
+setup plugin alembic.autogenerate.defaults
+setup plugin alembic.autogenerate.comments
+Could not autodetect AIMDO implementation, assuming Nvidia
+comfy-aimdo unsupported operating system: Darwin
+NOTE: comfy-aimdo currently only supports Windows and Linux
+[ComfyUI-Manager] Using `uv` as Python module for pip operations.
+Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[START] Security scan
+[DONE] Security scan
+## ComfyUI-Manager: installing dependencies done.
+** ComfyUI startup time: 2026-05-01 13:13:36.024
+** Platform: Darwin
+** Python version: 3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 17.0.0 (clang-1700.6.3.2)]
+** Python executable: /opt/homebrew/opt/python@3.11/bin/python3.11
+** ComfyUI Path: /Users/kikocostato/ComfyUI
+** ComfyUI Base Folder Path: /Users/kikocostato/ComfyUI
+** User directory: /Users/kikocostato/ComfyUI/user
+** ComfyUI-Manager config path: /Users/kikocostato/ComfyUI/user/__manager/config.ini
+** Log path: /Users/kikocostato/ComfyUI/user/comfyui.log
+Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+
+Prestartup times for custom nodes:
+   0.0 seconds: /Users/kikocostato/ComfyUI/custom_nodes/rgthree-comfy
+   3.5 seconds: /Users/kikocostato/ComfyUI/custom_nodes/ComfyUI-Manager
+
+Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'Extension file not found: /opt/homebrew/lib/python3.11/site-packages/comfy_kitchen/backends/cuda/_C.abi3.so', 'capabilities': []}
+Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
+Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['apply_rope', 'apply_rope1', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4']}
+Checkpoint files will always be loaded safely.
+Total VRAM 131072 MB, total RAM 131072 MB
+pytorch version: 2.11.0
+Mac Version (26, 4)
+Set vram state to: SHARED
+Device: mps
+Using sub quadratic optimization for attention, if you have memory or speed issues try using: --use-split-cross-attention
+objc[31359]: Class AVFFrameReceiver is implemented in both /opt/homebrew/lib/python3.11/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1315c03a8) and /opt/homebrew/lib/python3.11/site-packages/av/.dylibs/libavdevice.62.1.100.dylib (0x13db643a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[31359]: Class AVFAudioReceiver is implemented in both /opt/homebrew/lib/python3.11/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1315c03f8) and /opt/homebrew/lib/python3.11/site-packages/av/.dylibs/libavdevice.62.1.100.dylib (0x13db643f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+Python version: 3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 17.0.0 (clang-1700.6.3.2)]
+ComfyUI version: 0.20.1
+comfy-aimdo version: 0.3.0
+comfy-kitchen version: 0.2.8
+ComfyUI frontend version: 1.42.15
+[Prompt Server] web root: /opt/homebrew/lib/python3.11/site-packages/comfyui_frontend_package/static
+Asset seeder disabled
+### Loading: ComfyUI-Manager (V3.40)
+[ComfyUI-Manager] network_mode: public
+[ComfyUI-Manager] ComfyUI per-queue preview override detected (PR #11261). Manager's preview method feature is disabled. Use ComfyUI's --preview-method CLI option or 'Settings > Execution > Live preview method'.
+### ComfyUI Version: v0.20.1-10-gfce03984 | Released on '2026-04-28'
+
+[92m[rgthree-comfy] Loaded 48 epic nodes. 🎉[0m
+
+[33m[rgthree-comfy] ComfyUI's new Node 2.0 rendering may be incompatible with some rgthree-comfy nodes and features, breaking some rendering as well as losing the ability to access a node's properties (a vital part of many nodes). It also appears to run MUCH more slowly spiking CPU usage and causing jankiness and unresponsiveness, especially with large workflows. Personally I am not planning to use the new Nodes 2.0 and, unfortunately, am not able to invest the time to investigate and overhaul rgthree-comfy where needed. If you have issues when Nodes 2.0 is enabled, I'd urge you to switch it off as well and join me in hoping ComfyUI is not planning to deprecate the existing, stable canvas rendering all together.
+[0m
+[36;20m[/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux] | INFO -> Using ckpts path: /Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/ckpts[0m
+[36;20m[/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux] | INFO -> Using symlinks: False[0m
+[36;20m[/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux] | INFO -> Using ort providers: ['CUDAExecutionProvider', 'DirectMLExecutionProvider', 'OpenVINOExecutionProvider', 'ROCMExecutionProvider', 'CPUExecutionProvider', 'CoreMLExecutionProvider'][0m
+
+
+Full error log from comfyui_controlnet_aux: 
+Traceback (most recent call last):
+  File "/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/__init__.py", line 35, in load_nodes
+    module = importlib.import_module(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.15/Frameworks/Python.framework/Versions/3.11/lib/python3.11/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/node_wrappers/dwpose.py", line 5, in <module>
+    from ..src.custom_controlnet_aux.dwpose import DwposeDetector, AnimalposeDetector
+  File "/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/src/custom_controlnet_aux/dwpose/__init__.py", line 15, in <module>
+    from . import util
+  File "/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/src/custom_controlnet_aux/dwpose/util.py", line 3, in <module>
+    import matplotlib
+ModuleNotFoundError: No module named 'matplotlib'
+
+
+Traceback (most recent call last):
+  File "/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/__init__.py", line 35, in load_nodes
+    module = importlib.import_module(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.15/Frameworks/Python.framework/Versions/3.11/lib/python3.11/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/node_wrappers/pose_keypoint_postprocess.py", line 11, in <module>
+    from ..src.custom_controlnet_aux.dwpose import draw_poses, draw_animalposes, decode_json_as_poses
+  File "/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/src/custom_controlnet_aux/dwpose/__init__.py", line 15, in <module>
+    from . import util
+  File "/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/src/custom_controlnet_aux/dwpose/util.py", line 3, in <module>
+    import matplotlib
+ModuleNotFoundError: No module named 'matplotlib'
+
+
+
+[36;20m[/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux] | INFO -> Some nodes failed to load:
+	Failed to import module dwpose because ModuleNotFoundError: No module named 'matplotlib'
+	Failed to import module pose_keypoint_postprocess because ModuleNotFoundError: No module named 'matplotlib'
+
+Check that you properly installed the dependencies.
+If you think this is a bug, please report it on the github page (https://github.com/Fannovel16/comfyui_controlnet_aux/issues)[0m
+[ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/alter-list.json
+[ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/model-list.json
+[VideoHelperSuite] - [0;33mWARNING[0m - Failed to import imageio_ffmpeg
+
+Import times for custom nodes:
+   0.0 seconds: /Users/kikocostato/ComfyUI/custom_nodes/websocket_image_save.py
+   0.0 seconds: /Users/kikocostato/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
+   0.0 seconds: /Users/kikocostato/ComfyUI/custom_nodes/rgthree-comfy
+   0.1 seconds: /Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux
+   0.1 seconds: /Users/kikocostato/ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved
+   0.2 seconds: /Users/kikocostato/ComfyUI/custom_nodes/ComfyUI-Manager
+
+Context impl SQLiteImpl.
+Will assume non-transactional DDL.
+Starting server
+
+To see the GUI go to: http://127.0.0.1:8188
+[ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/github-stats.json
+[ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/extension-node-map.json
+[ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json
+FETCH ComfyRegistry Data: 5/143
+FETCH ComfyRegistry Data: 10/143
+FETCH ComfyRegistry Data: 15/143
+FETCH ComfyRegistry Data: 20/143
+FETCH ComfyRegistry Data: 25/143
+FETCH ComfyRegistry Data: 30/143
+FETCH ComfyRegistry Data: 35/143
+FETCH ComfyRegistry Data: 40/143
+FETCH ComfyRegistry Data: 45/143
+FETCH ComfyRegistry Data: 50/143
+FETCH ComfyRegistry Data: 55/143
+FETCH ComfyRegistry Data: 60/143
+FETCH ComfyRegistry Data: 65/143
+FETCH ComfyRegistry Data: 70/143
+FETCH ComfyRegistry Data: 75/143
+FETCH ComfyRegistry Data: 80/143
+FETCH ComfyRegistry Data: 85/143
+FETCH ComfyRegistry Data: 90/143
+FETCH ComfyRegistry Data: 95/143
+FETCH ComfyRegistry Data: 100/143
+FETCH ComfyRegistry Data: 105/143
+FETCH ComfyRegistry Data: 110/143
+FETCH ComfyRegistry Data: 115/143
+FETCH ComfyRegistry Data: 120/143
+FETCH ComfyRegistry Data: 125/143
+FETCH ComfyRegistry Data: 130/143
+FETCH ComfyRegistry Data: 135/143
+FETCH ComfyRegistry Data: 140/143
+FETCH ComfyRegistry Data [DONE]
+[ComfyUI-Manager] default cache updated: https://api.comfy.org/nodes
+FETCH DATA from: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json [DONE]
+[ComfyUI-Manager] All startup tasks have been completed.
+[DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[DEPRECATION WARNING] Detected import of deprecated legacy API: /extensions/core/groupNode.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[DEPRECATION WARNING] Detected import of deprecated legacy API: /extensions/core/widgetInputs.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui/components/buttonGroup.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui/components/button.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[ComfyUI-Manager] The ComfyRegistry cache update is still in progress, so an outdated cache is being used.
+FETCH DATA from: /Users/kikocostato/ComfyUI/user/__manager/cache/1514988643_custom-node-list.json [DONE]
+FETCH DATA from: /Users/kikocostato/ComfyUI/user/__manager/cache/746607195_github-stats.json [DONE]
+FETCH DATA from: /Users/kikocostato/ComfyUI/user/__manager/cache/832903789_extras.json [DONE]
+FETCH DATA from: /Users/kikocostato/ComfyUI/user/__manager/cache/1742899825_extension-node-map.json [DONE]
+[ComfyUI-Manager] Updating ComfyUI: v0.20.1-10-gfce03984 -> v0.20.1
+Install: pip packages
+Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'comfyui-frontend-package==1.42.15']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 3ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'comfyui-workflow-templates==0.9.63']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 6ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'comfyui-embedded-docs==0.4.4']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 3ms
+[ComfyUI-Manager] skip black listed pip installation: 'torch'
+[ComfyUI-Manager] skip black listed pip installation: 'torchsde'
+[ComfyUI-Manager] skip black listed pip installation: 'torchvision'
+[ComfyUI-Manager] skip black listed pip installation: 'torchaudio'
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'numpy>=1.25.0']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 3ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'einops']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 3ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'transformers>=4.50.3']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 72ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'tokenizers>=0.13.3']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 2ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'sentencepiece']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 4ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'safetensors>=0.4.2']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 1ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'aiohttp>=3.11.8']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 39ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'yarl>=1.18.0']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 1ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'pyyaml']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 1ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'Pillow']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 10ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'scipy']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 4ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'tqdm']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 1ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'psutil']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 4ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'alembic']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 14ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'SQLAlchemy>=2.0']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 2ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'filelock']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 1ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'av>=14.2.0']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 4ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'comfy-kitchen>=0.2.8']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 7ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'comfy-aimdo==0.2.14']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Resolved 1 package in 1.99s
+[!] Prepared 1 package in 380ms
+[!] Uninstalled 1 package in 7ms
+[!] Installed 1 package in 5ms
+[!]  - comfy-aimdo==0.3.0
+[!]  + comfy-aimdo==0.2.14
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'requests']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 35ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'simpleeval>=1.0.0']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 3ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'blake3']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 5ms
+Line is comment...skipping
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'kornia>=0.7.1']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 20ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'spandrel']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 13ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'pydantic~=2.0']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 33ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'pydantic-settings~=2.0']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 14ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'PyOpenGL']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 4ms
+
+## ComfyUI-Manager: EXECUTE => ['/opt/homebrew/opt/python@3.11/bin/python3.11', 
+'-m', 'uv', 'pip', 'install', 'glfw']
+[!] Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[!] Checked 1 package in 3ms
+Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+ComfyUI is updated to latest stable version.
+
+[ComfyUI-Manager] Queued works are completed.
+{'update-comfyui': 1}
+
+After restarting ComfyUI, please refresh the browser.
+
+Restarting... [Legacy Mode]
+
+
+Command: ['/opt/homebrew/opt/python@3.11/bin/python3.11', 'main.py', '--force-fp16']
+setup plugin alembic.autogenerate.schemas
+setup plugin alembic.autogenerate.tables
+setup plugin alembic.autogenerate.types
+setup plugin alembic.autogenerate.constraints
+setup plugin alembic.autogenerate.defaults
+setup plugin alembic.autogenerate.comments
+comfy-aimdo os not supported Darwin
+NOTE: comfy-aimdo is currently only support for Windows and Linux
+[ComfyUI-Manager] Using `uv` as Python module for pip operations.
+Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+[START] Security scan
+[DONE] Security scan
+## ComfyUI-Manager: installing dependencies done.
+** ComfyUI startup time: 2026-05-01 13:57:48.036
+** Platform: Darwin
+** Python version: 3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 17.0.0 (clang-1700.6.3.2)]
+** Python executable: /opt/homebrew/opt/python@3.11/bin/python3.11
+** ComfyUI Path: /Users/kikocostato/ComfyUI
+** ComfyUI Base Folder Path: /Users/kikocostato/ComfyUI
+** User directory: /Users/kikocostato/ComfyUI/user
+** ComfyUI-Manager config path: /Users/kikocostato/ComfyUI/user/__manager/config.ini
+** Log path: /Users/kikocostato/ComfyUI/user/comfyui.log
+Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+Using Python 3.11.15 environment at: /opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11
+
+Prestartup times for custom nodes:
+   0.0 seconds: /Users/kikocostato/ComfyUI/custom_nodes/rgthree-comfy
+   2.6 seconds: /Users/kikocostato/ComfyUI/custom_nodes/ComfyUI-Manager
+
+Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['apply_rope', 'apply_rope1', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4']}
+Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
+Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'Extension file not found: /opt/homebrew/lib/python3.11/site-packages/comfy_kitchen/backends/cuda/_C.abi3.so', 'capabilities': []}
+Checkpoint files will always be loaded safely.
+Total VRAM 131072 MB, total RAM 131072 MB
+pytorch version: 2.11.0
+Mac Version (26, 4)
+Set vram state to: SHARED
+Device: mps
+Using sub quadratic optimization for attention, if you have memory or speed issues try using: --use-split-cross-attention
+objc[31359]: Class AVFFrameReceiver is implemented in both /opt/homebrew/lib/python3.11/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x130e2c3a8) and /opt/homebrew/lib/python3.11/site-packages/av/.dylibs/libavdevice.62.1.100.dylib (0x13d4883a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[31359]: Class AVFAudioReceiver is implemented in both /opt/homebrew/lib/python3.11/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x130e2c3f8) and /opt/homebrew/lib/python3.11/site-packages/av/.dylibs/libavdevice.62.1.100.dylib (0x13d4883f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+Python version: 3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 17.0.0 (clang-1700.6.3.2)]
+ComfyUI version: 0.20.1
+comfy-aimdo version: 0.2.14
+comfy-kitchen version: 0.2.8
+ComfyUI frontend version: 1.42.15
+[Prompt Server] web root: /opt/homebrew/lib/python3.11/site-packages/comfyui_frontend_package/static
+Asset seeder disabled
+### Loading: ComfyUI-Manager (V3.40)
+[ComfyUI-Manager] network_mode: public
+[ComfyUI-Manager] ComfyUI per-queue preview override detected (PR #11261). Manager's preview method feature is disabled. Use ComfyUI's --preview-method CLI option or 'Settings > Execution > Live preview method'.
+### ComfyUI Revision: 5094 [64b8457f] *DETACHED | Released on '2026-04-27'
+
+[92m[rgthree-comfy] Loaded 48 exciting nodes. 🎉[0m
+
+[33m[rgthree-comfy] ComfyUI's new Node 2.0 rendering may be incompatible with some rgthree-comfy nodes and features, breaking some rendering as well as losing the ability to access a node's properties (a vital part of many nodes). It also appears to run MUCH more slowly spiking CPU usage and causing jankiness and unresponsiveness, especially with large workflows. Personally I am not planning to use the new Nodes 2.0 and, unfortunately, am not able to invest the time to investigate and overhaul rgthree-comfy where needed. If you have issues when Nodes 2.0 is enabled, I'd urge you to switch it off as well and join me in hoping ComfyUI is not planning to deprecate the existing, stable canvas rendering all together.
+[0m
+[36;20m[/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux] | INFO -> Using ckpts path: /Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/ckpts[0m
+[36;20m[/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux] | INFO -> Using symlinks: False[0m
+[36;20m[/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux] | INFO -> Using ort providers: ['CUDAExecutionProvider', 'DirectMLExecutionProvider', 'OpenVINOExecutionProvider', 'ROCMExecutionProvider', 'CPUExecutionProvider', 'CoreMLExecutionProvider'][0m
+
+
+Full error log from comfyui_controlnet_aux: 
+Traceback (most recent call last):
+  File "/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/__init__.py", line 35, in load_nodes
+    module = importlib.import_module(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.15/Frameworks/Python.framework/Versions/3.11/lib/python3.11/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/node_wrappers/dwpose.py", line 5, in <module>
+    from ..src.custom_controlnet_aux.dwpose import DwposeDetector, AnimalposeDetector
+  File "/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/src/custom_controlnet_aux/dwpose/__init__.py", line 15, in <module>
+    from . import util
+  File "/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/src/custom_controlnet_aux/dwpose/util.py", line 3, in <module>
+    import matplotlib
+ModuleNotFoundError: No module named 'matplotlib'
+
+
+Traceback (most recent call last):
+  File "/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/__init__.py", line 35, in load_nodes
+    module = importlib.import_module(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.15/Frameworks/Python.framework/Versions/3.11/lib/python3.11/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/node_wrappers/pose_keypoint_postprocess.py", line 11, in <module>
+    from ..src.custom_controlnet_aux.dwpose import draw_poses, draw_animalposes, decode_json_as_poses
+  File "/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/src/custom_controlnet_aux/dwpose/__init__.py", line 15, in <module>
+    from . import util
+  File "/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux/src/custom_controlnet_aux/dwpose/util.py", line 3, in <module>
+    import matplotlib
+ModuleNotFoundError: No module named 'matplotlib'
+
+
+
+[36;20m[/Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux] | INFO -> Some nodes failed to load:
+	Failed to import module dwpose because ModuleNotFoundError: No module named 'matplotlib'
+	Failed to import module pose_keypoint_postprocess because ModuleNotFoundError: No module named 'matplotlib'
+
+Check that you properly installed the dependencies.
+If you think this is a bug, please report it on the github page (https://github.com/Fannovel16/comfyui_controlnet_aux/issues)[0m
+[VideoHelperSuite] - [0;33mWARNING[0m - Failed to import imageio_ffmpeg
+
+Import times for custom nodes:
+   0.0 seconds: /Users/kikocostato/ComfyUI/custom_nodes/websocket_image_save.py
+   0.0 seconds: /Users/kikocostato/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
+   0.0 seconds: /Users/kikocostato/ComfyUI/custom_nodes/rgthree-comfy
+   0.0 seconds: /Users/kikocostato/ComfyUI/custom_nodes/comfyui_controlnet_aux
+   0.1 seconds: /Users/kikocostato/ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved
+   0.1 seconds: /Users/kikocostato/ComfyUI/custom_nodes/ComfyUI-Manager
+
+Context impl SQLiteImpl.
+Will assume non-transactional DDL.
+Starting server
+
+To see the GUI go to: http://127.0.0.1:8188
+[ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/alter-list.json
+[ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/model-list.json
+[ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/github-stats.json
+[ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/extension-node-map.json
+[ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json
+[DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[DEPRECATION WARNING] Detected import of deprecated legacy API: /extensions/core/groupNode.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[DEPRECATION WARNING] Detected import of deprecated legacy API: /extensions/core/widgetInputs.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui/components/buttonGroup.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui/components/button.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+FETCH ComfyRegistry Data: 5/143
+FETCH ComfyRegistry Data: 10/143
+FETCH ComfyRegistry Data: 15/143
+FETCH ComfyRegistry Data: 20/143
+FETCH ComfyRegistry Data: 25/143
+FETCH ComfyRegistry Data: 30/143
+FETCH ComfyRegistry Data: 35/143
+FETCH ComfyRegistry Data: 40/143
+FETCH ComfyRegistry Data: 45/143
+FETCH ComfyRegistry Data: 50/143
+FETCH ComfyRegistry Data: 55/143
+FETCH ComfyRegistry Data: 60/143
+FETCH ComfyRegistry Data: 65/143
+FETCH ComfyRegistry Data: 70/143
+FETCH ComfyRegistry Data: 75/143
+FETCH ComfyRegistry Data: 80/143
+FETCH ComfyRegistry Data: 85/143
+FETCH ComfyRegistry Data: 90/143
+FETCH ComfyRegistry Data: 95/143
+FETCH ComfyRegistry Data: 100/143
+FETCH ComfyRegistry Data: 105/143
+FETCH ComfyRegistry Data: 110/143
+FETCH ComfyRegistry Data: 115/143
+FETCH ComfyRegistry Data: 120/143
+FETCH ComfyRegistry Data: 125/143
+FETCH ComfyRegistry Data: 130/143
+FETCH ComfyRegistry Data: 135/143
+FETCH ComfyRegistry Data: 140/143
+FETCH ComfyRegistry Data [DONE]
+[ComfyUI-Manager] default cache updated: https://api.comfy.org/nodes
+FETCH DATA from: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json [DONE]
+[ComfyUI-Manager] All startup tasks have been completed.
+got prompt
+Failed to validate prompt for output 178:
+* VAELoader 39:
+  - Value not in list: vae_name: 'wan_2.1_vae.safetensors' not in ['pixel_space']
+* LoadImage 185:
+  - Custom validation failed for node: image - Invalid image file: ComfyUI_00091_.png
+* CLIPVisionLoader 181:
+  - Value not in list: clip_name: 'clip_vision_h.safetensors' not in []
+* CLIPLoader 38:
+  - Value not in list: clip_name: 'umt5_xxl_fp8_e4m3fn_scaled.safetensors' not in []
+* UNETLoader 37:
+  - Value not in list: unet_name: 'WAN2.1\Wan2_1-I2V-14B-480P_fp8_e4m3fn.safetensors' not in []
+Output will be ignored
+invalid prompt: {'type': 'prompt_outputs_failed_validation', 'message': 'Prompt outputs failed validation', 'details': '', 'extra_info': {}}
+got prompt
+Prompt executed in 230.68 seconds
+[ComfyUI-Manager] The ComfyRegistry cache update is still in progress, so an outdated cache is being used.
+FETCH DATA from: /Users/kikocostato/ComfyUI/user/__manager/cache/1514988643_custom-node-list.json [DONE]
+FETCH DATA from: /Users/kikocostato/ComfyUI/user/__manager/cache/746607195_github-stats.json [DONE]
+FETCH DATA from: /Users/kikocostato/ComfyUI/user/__manager/cache/832903789_extras.json [DONE]
+FETCH DATA from: /Users/kikocostato/ComfyUI/user/__manager/cache/1742899825_extension-node-map.json [DONE]
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+got prompt
+WARNING: [Errno 21] Is a directory: '/Users/kikocostato/ComfyUI/input/'
+!!! Exception during processing !!! [Errno 21] Is a directory: '/Users/kikocostato/ComfyUI/input/'
+Traceback (most recent call last):
+  File "/Users/kikocostato/ComfyUI/node_helpers.py", line 58, in pillow
+    x = fn(arg)
+        ^^^^^^^
+  File "/opt/homebrew/lib/python3.11/site-packages/PIL/Image.py", line 3635, in open
+    fp = builtins.open(filename, "rb")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+IsADirectoryError: [Errno 21] Is a directory: '/Users/kikocostato/ComfyUI/input/'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/kikocostato/ComfyUI/execution.py", line 534, in execute
+    output_data, output_ui, has_subgraph, has_pending_tasks = await get_output_data(prompt_id, unique_id, obj, input_data_all, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/execution.py", line 334, in get_output_data
+    return_values = await _async_map_node_over_list(prompt_id, unique_id, obj, input_data_all, obj.FUNCTION, allow_interrupt=True, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/execution.py", line 308, in _async_map_node_over_list
+    await process_inputs(input_dict, i)
+  File "/Users/kikocostato/ComfyUI/execution.py", line 296, in process_inputs
+    result = f(**inputs)
+             ^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/nodes.py", line 1719, in load_image
+    img = node_helpers.pillow(Image.open, image_path)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/node_helpers.py", line 62, in pillow
+    x = fn(arg)
+        ^^^^^^^
+  File "/opt/homebrew/lib/python3.11/site-packages/PIL/Image.py", line 3635, in open
+    fp = builtins.open(filename, "rb")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+IsADirectoryError: [Errno 21] Is a directory: '/Users/kikocostato/ComfyUI/input/'
+
+Prompt executed in 0.07 seconds
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+got prompt
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+!!! Exception during processing !!! Payment Required: Please add credits to your account to use this node.
+Traceback (most recent call last):
+  File "/Users/kikocostato/ComfyUI/execution.py", line 453, in execute
+    raise ex
+  File "/Users/kikocostato/ComfyUI/execution.py", line 449, in execute
+    results.append(r.result())
+                   ^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/execution.py", line 285, in async_wrapper
+    return await f(**args)
+           ^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api/internal/__init__.py", line 145, in wrapped_async_func
+    return await method(locked_class, **inputs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api/latest/_io.py", line 1846, in EXECUTE_NORMALIZED_ASYNC
+    to_return = await cls.execute(*args, **kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api_nodes/nodes_bytedance.py", line 1536, in execute
+    initial_response = await sync_op(
+                       ^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api_nodes/util/client.py", line 112, in sync_op
+    raw = await sync_op_raw(
+          ^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api_nodes/util/client.py", line 242, in sync_op_raw
+    return await _request_base(cfg, expect_binary=as_binary)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api_nodes/util/client.py", line 766, in _request_base
+    raise Exception(msg)
+Exception: Payment Required: Please add credits to your account to use this node.
+
+Prompt executed in 6.49 seconds
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+got prompt
+!!! Exception during processing !!! Payment Required: Please add credits to your account to use this node.
+Traceback (most recent call last):
+  File "/Users/kikocostato/ComfyUI/execution.py", line 453, in execute
+    raise ex
+  File "/Users/kikocostato/ComfyUI/execution.py", line 449, in execute
+    results.append(r.result())
+                   ^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/execution.py", line 285, in async_wrapper
+    return await f(**args)
+           ^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api/internal/__init__.py", line 145, in wrapped_async_func
+    return await method(locked_class, **inputs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api/latest/_io.py", line 1846, in EXECUTE_NORMALIZED_ASYNC
+    to_return = await cls.execute(*args, **kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api_nodes/nodes_bytedance.py", line 1536, in execute
+    initial_response = await sync_op(
+                       ^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api_nodes/util/client.py", line 112, in sync_op
+    raw = await sync_op_raw(
+          ^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api_nodes/util/client.py", line 242, in sync_op_raw
+    return await _request_base(cfg, expect_binary=as_binary)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api_nodes/util/client.py", line 766, in _request_base
+    raise Exception(msg)
+Exception: Payment Required: Please add credits to your account to use this node.
+
+Prompt executed in 4.91 seconds
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+got prompt
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+!!! Exception during processing !!! Payment Required: Please add credits to your account to use this node.
+Traceback (most recent call last):
+  File "/Users/kikocostato/ComfyUI/execution.py", line 453, in execute
+    raise ex
+  File "/Users/kikocostato/ComfyUI/execution.py", line 449, in execute
+    results.append(r.result())
+                   ^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/execution.py", line 285, in async_wrapper
+    return await f(**args)
+           ^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api/internal/__init__.py", line 145, in wrapped_async_func
+    return await method(locked_class, **inputs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api/latest/_io.py", line 1846, in EXECUTE_NORMALIZED_ASYNC
+    to_return = await cls.execute(*args, **kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api_nodes/nodes_bytedance.py", line 1536, in execute
+    initial_response = await sync_op(
+                       ^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api_nodes/util/client.py", line 112, in sync_op
+    raw = await sync_op_raw(
+          ^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api_nodes/util/client.py", line 242, in sync_op_raw
+    return await _request_base(cfg, expect_binary=as_binary)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api_nodes/util/client.py", line 766, in _request_base
+    raise Exception(msg)
+Exception: Payment Required: Please add credits to your account to use this node.
+
+Prompt executed in 7.25 seconds
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+got prompt
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+!!! Exception during processing !!! Payment Required: Please add credits to your account to use this node.
+Traceback (most recent call last):
+  File "/Users/kikocostato/ComfyUI/execution.py", line 453, in execute
+    raise ex
+  File "/Users/kikocostato/ComfyUI/execution.py", line 449, in execute
+    results.append(r.result())
+                   ^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/execution.py", line 285, in async_wrapper
+    return await f(**args)
+           ^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api/internal/__init__.py", line 145, in wrapped_async_func
+    return await method(locked_class, **inputs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api/latest/_io.py", line 1846, in EXECUTE_NORMALIZED_ASYNC
+    to_return = await cls.execute(*args, **kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api_nodes/nodes_bytedance.py", line 1536, in execute
+    initial_response = await sync_op(
+                       ^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api_nodes/util/client.py", line 112, in sync_op
+    raw = await sync_op_raw(
+          ^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api_nodes/util/client.py", line 242, in sync_op_raw
+    return await _request_base(cfg, expect_binary=as_binary)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kikocostato/ComfyUI/comfy_api_nodes/util/client.py", line 766, in _request_base
+    raise Exception(msg)
+Exception: Payment Required: Please add credits to your account to use this node.
+
+Prompt executed in 5.02 seconds
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403
+WARNING: request with non matching host and origin 127.0.0.1:8188 != localhost:8000, returning 403

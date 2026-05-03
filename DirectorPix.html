@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DirectorPix - Gerador de Prompts para Runway</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --surface-color: rgba(30, 41, 59, 0.7);
+            --primary: #8b5cf6;
+            --primary-hover: #7c3aed;
+            --text-main: #f8fafc;
+            --text-muted: #cbd5e1;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            background-image: 
+                radial-gradient(at 100% 0%, rgba(139, 92, 246, 0.15) 0px, transparent 50%),
+                radial-gradient(at 0% 100%, rgba(56, 189, 248, 0.15) 0px, transparent 50%);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 3rem;
+            background: linear-gradient(to right, #a78bfa, #38bdf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .glass-panel {
+            background: var(--surface-color);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 2rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .control-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        label {
+            font-weight: 600;
+            color: #fff;
+            font-size: 0.95rem;
+        }
+
+        input[type="text"], select {
+            width: 100%;
+            padding: 0.8rem;
+            background: rgba(15, 23, 42, 0.8);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 8px;
+            color: white;
+            font-size: 1rem;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 1rem;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: center;
+            box-shadow: 0 4px 14px rgba(139, 92, 246, 0.4);
+        }
+
+        .btn:hover {
+            background: var(--primary-hover);
+            transform: translateY(-2px);
+        }
+
+        .result-box {
+            background: rgba(0,0,0,0.4);
+            border: 1px dashed rgba(255,255,255,0.3);
+            border-radius: 12px;
+            padding: 1.5rem;
+            font-size: 1.2rem;
+            font-family: monospace;
+            color: #38bdf8;
+            min-height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            word-wrap: break-word;
+        }
+
+        .copy-btn {
+            background: #10b981;
+            box-shadow: 0 4px 14px rgba(16, 185, 129, 0.4);
+            margin-top: 1rem;
+            display: none;
+        }
+        .copy-btn:hover {
+            background: #059669;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>DirectorPix</h1>
+            <p>Seu Assistente de Direção de Cena para o Runway Gen-3</p>
+        </header>
+
+        <div class="glass-panel">
+            <div class="control-group">
+                <label>👤 Qual é o sujeito ou objeto principal da imagem?</label>
+                <input type="text" id="subject" placeholder="Ex: A futuristic robot, a woman in a red dress, a sports car..." value="A mysterious character">
+            </div>
+
+            <div class="grid-2">
+                <div class="control-group">
+                    <label>🎥 Movimento de Câmera</label>
+                    <select id="cameraMove">
+                        <option value="Slow pan to the right">Pan para a Direita (Slow Pan Right)</option>
+                        <option value="Slow pan to the left">Pan para a Esquerda (Slow Pan Left)</option>
+                        <option value="Slow push in, tracking forward">Zoom In (Aproximação lenta)</option>
+                        <option value="Slow pull back">Zoom Out (Afastamento lento)</option>
+                        <option value="Circling camera, tracking shot">Câmera Orbitando (Orbit)</option>
+                        <option value="Drone flying over, aerial shot">Visão de Drone (Aerial)</option>
+                        <option value="Handheld camera movement, slight shake">Câmera na Mão (Handheld / Tremor)</option>
+                        <option value="Stationary camera, locked off shot">Câmera Estática (Sem movimento)</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label>🏃 Ação do Personagem / Cena</label>
+                    <select id="action">
+                        <option value="subtle breathing and blinking">Respiração sutil e piscando</option>
+                        <option value="walking forward confidently">Caminhando para frente confiante</option>
+                        <option value="looking around the environment">Olhando ao redor do ambiente</option>
+                        <option value="talking and gesturing">Falando e gesticulando</option>
+                        <option value="wind blowing through hair and clothes">Vento batendo no cabelo e roupas</option>
+                        <option value="turning head to face the camera">Virando o rosto para olhar para a câmera</option>
+                        <option value="running in slow motion">Correndo em câmera lenta</option>
+                        <option value="particles floating in the air, dynamic elements">Partículas voando (Ideal para cenários sem humanos)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <div class="control-group">
+                    <label>🎬 Estilo Visual / Atmosfera</label>
+                    <select id="atmosphere">
+                        <option value="cinematic, highly detailed, 4k resolution, photorealistic">Cinematográfico Realista</option>
+                        <option value="moody lighting, dramatic shadows, cinematic">Sombrio e Dramático</option>
+                        <option value="golden hour lighting, warm colors, cinematic">Golden Hour (Por do sol quente)</option>
+                        <option value="neon cyberpunk lighting, high contrast">Cyberpunk / Neon</option>
+                        <option value="vintage film aesthetic, 35mm, subtle film grain">Filme Vintage (Granulado 35mm)</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label>⏱️ Velocidade da Ação</label>
+                    <select id="speed">
+                        <option value="slow motion">Câmera Lenta (Slow Motion)</option>
+                        <option value="normal speed">Velocidade Normal</option>
+                        <option value="hyperlapse, fast paced">Acelerado (Time-lapse/Hyperlapse)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <label>⏳ Duração do Clipe (Atenção no Runway!)</label>
+                <div style="background: rgba(255, 255, 255, 0.05); padding: 1rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1); font-size: 0.9rem;">
+                    O tempo real do clipe <strong>não é definido pelo texto</strong>, mas sim por um botão na interface do Runway Gen-3.<br><br>
+                    No site do Runway, logo ao lado da caixa onde você digita o prompt, você deve escolher entre:<br>
+                    🔘 <strong>5 Segundos</strong> (Gasta menos créditos, ideal para a maioria das cenas)<br>
+                    🔘 <strong>10 Segundos</strong> (Para cenas de câmera muito lentas e longas)
+                </div>
+            </div>
+
+            <button class="btn" onclick="generatePrompt()">Gerar Prompt (Inglês)</button>
+
+            <div class="result-box" id="resultText">
+                O prompt do seu filme aparecerá aqui...
+            </div>
+            
+            <button class="btn copy-btn" id="copyBtn" onclick="copyPrompt()">📋 Copiar para o Runway</button>
+        </div>
+    </div>
+
+    <script>
+        function generatePrompt() {
+            const subject = document.getElementById('subject').value || "The subject";
+            const cameraMove = document.getElementById('cameraMove').value;
+            const action = document.getElementById('action').value;
+            const atmosphere = document.getElementById('atmosphere').value;
+            const speed = document.getElementById('speed').value;
+
+            // Fórmula Runway: Camera + Speed + Subject + Action + Atmosphere
+            const finalPrompt = `${cameraMove}. ${speed}. ${subject} is ${action}. ${atmosphere}.`;
+
+            const resultText = document.getElementById('resultText');
+            resultText.innerText = finalPrompt;
+
+            const copyBtn = document.getElementById('copyBtn');
+            copyBtn.style.display = 'block';
+            copyBtn.innerText = "📋 Copiar para o Runway";
+        }
+
+        function copyPrompt() {
+            const textToCopy = document.getElementById('resultText').innerText;
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                const copyBtn = document.getElementById('copyBtn');
+                copyBtn.innerText = "✅ Copiado! Cole no Runway";
+            });
+        }
+    </script>
+</body>
+</html>

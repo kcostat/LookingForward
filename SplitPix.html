@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SplitPix - Social Media Cropper</title>
+    <!-- Cropper.js CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --surface-color: rgba(30, 41, 59, 0.7);
+            --primary: #8b5cf6;
+            --primary-hover: #7c3aed;
+            --text-main: #f8fafc;
+            --text-muted: #cbd5e1;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(139, 92, 246, 0.15) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(56, 189, 248, 0.15) 0px, transparent 50%);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            background-attachment: fixed;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 3rem;
+            background: linear-gradient(to right, #a78bfa, #38bdf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        p {
+            color: var(--text-muted);
+        }
+
+        .glass-panel {
+            background: var(--surface-color);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 2rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            width: 100%;
+        }
+
+        .upload-area {
+            border: 2px dashed rgba(255, 255, 255, 0.2);
+            border-radius: 16px;
+            padding: 4rem 2rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .upload-area:hover, .upload-area.dragover {
+            border-color: var(--primary);
+            background: rgba(139, 92, 246, 0.05);
+        }
+
+        .upload-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        #fileInput {
+            display: none;
+        }
+
+        .board-wrapper {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+            animation: fadeIn 0.5s ease;
+            width: 100%;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .formats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.5rem;
+            width: 100%;
+        }
+
+        .crop-card {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .crop-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .crop-header h3 {
+            font-size: 1.1rem;
+            color: #fff;
+        }
+
+        .crop-header span {
+            font-size: 0.8rem;
+            color: var(--primary);
+            background: rgba(139, 92, 246, 0.2);
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+        }
+
+        .img-container {
+            width: 100%;
+            height: 300px; /* Fixed height for cropper UI */
+            background: #000;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .img-container img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 9999px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.2s;
+            box-shadow: 0 4px 14px rgba(139, 92, 246, 0.4);
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn:hover {
+            background: var(--primary-hover);
+            transform: translateY(-2px);
+        }
+
+        .controls {
+            display: flex;
+            gap: 1rem;
+            width: 100%;
+            justify-content: space-between;
+        }
+        
+        .btn-secondary {
+            background: rgba(255,255,255,0.1);
+            box-shadow: none;
+            width: auto;
+        }
+        
+        .btn-secondary:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        /* Cropper customization */
+        .cropper-view-box,
+        .cropper-face {
+            border-radius: 4px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>SplitPix Pro</h1>
+            <p>Ajuste e recorte uma única imagem para todos os formatos de redes sociais de uma vez.</p>
+        </header>
+
+        <div class="glass-panel" id="uploadPanel">
+            <label class="upload-area" id="dropZone" for="fileInput">
+                <span class="upload-icon">📸</span>
+                <h2>Arraste sua imagem original para cá</h2>
+                <p style="margin-top: 0.5rem">ou clique para selecionar do computador</p>
+                <input type="file" id="fileInput" accept="image/*">
+            </label>
+        </div>
+
+        <div class="glass-panel board-wrapper" id="boardPanel">
+            <div class="controls" style="margin-bottom: 1rem;">
+                <button class="btn btn-secondary" onclick="resetBoard()">← Trocar Imagem</button>
+                <button class="btn btn-secondary" style="background: var(--primary);" onclick="downloadAll()">Baixar Todos (.zip)</button>
+            </div>
+            
+            <p style="text-align: center; margin-bottom: 1rem;">Arraste a imagem dentro de cada quadro para ajustar o enquadramento perfeito!</p>
+
+            <div class="formats-grid" id="formatsGrid">
+                <!-- Croppers will be injected here -->
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Cropper.js & JSZip -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+
+    <script>
+        const dropZone = document.getElementById('dropZone');
+        const fileInput = document.getElementById('fileInput');
+        const uploadPanel = document.getElementById('uploadPanel');
+        const boardPanel = document.getElementById('boardPanel');
+        const formatsGrid = document.getElementById('formatsGrid');
+
+        // Formats definition
+        const socialFormats = [
+            { id: 'insta-sq', name: 'Instagram Feed', ratio: 1/1, width: 1080, height: 1080, tag: '1:1' },
+            { id: 'insta-pt', name: 'Instagram Retrato', ratio: 4/5, width: 1080, height: 1350, tag: '4:5' },
+            { id: 'stories', name: 'Stories / Reels / TikTok', ratio: 9/16, width: 1080, height: 1920, tag: '9:16' },
+            { id: 'youtube', name: 'YouTube Thumbnail', ratio: 16/9, width: 1920, height: 1080, tag: '16:9' },
+            { id: 'twitter', name: 'X / LinkedIn Link', ratio: 1.91/1, width: 1200, height: 628, tag: '1.91:1' },
+            { id: 'ultrawide', name: 'Ultrawide / Cinema', ratio: 21/9, width: 2560, height: 1080, tag: '21:9' }
+        ];
+
+        let currentImageSrc = null;
+        let cropperInstances = [];
+
+        // Handle Drag & Drop
+        dropZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropZone.classList.add('dragover');
+        });
+
+        dropZone.addEventListener('dragleave', () => {
+            dropZone.classList.remove('dragover');
+        });
+
+        dropZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropZone.classList.remove('dragover');
+            if (e.dataTransfer.files && e.dataTransfer.files[0]) {
+                processImage(e.dataTransfer.files[0]);
+            }
+        });
+
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files && e.target.files[0]) {
+                processImage(e.target.files[0]);
+            }
+        });
+
+        function processImage(file) {
+            const reader = new FileReader();
+            reader.onload = function(event) {
+                currentImageSrc = event.target.result;
+                buildBoard();
+            }
+            reader.readAsDataURL(file);
+        }
+
+        function buildBoard() {
+            formatsGrid.innerHTML = '';
+            cropperInstances = [];
+
+            socialFormats.forEach((format, index) => {
+                // 1. Create Card HTML
+                const card = document.createElement('div');
+                card.className = 'crop-card';
+                card.innerHTML = `
+                    <div class="crop-header">
+                        <h3>${format.name}</h3>
+                        <span>${format.tag}</span>
+                    </div>
+                    <div class="img-container">
+                        <img id="img-${format.id}" src="${currentImageSrc}">
+                    </div>
+                    <button class="btn" onclick="downloadSingle(${index})">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                        Baixar
+                    </button>
+                `;
+                formatsGrid.appendChild(card);
+
+                // 2. Initialize Cropper.js for this image
+                const imgElement = document.getElementById(`img-${format.id}`);
+                const cropper = new Cropper(imgElement, {
+                    aspectRatio: format.ratio,
+                    viewMode: 1, // Restrict crop box to not exceed canvas
+                    dragMode: 'move', // Allow panning the image directly
+                    autoCropArea: 1, // Try to fit the maximum possible area initially
+                    guides: true,
+                    center: true,
+                    highlight: false,
+                    cropBoxMovable: true,
+                    cropBoxResizable: true,
+                    toggleDragModeOnDblclick: false
+                });
+
+                cropperInstances.push({
+                    format: format,
+                    cropper: cropper
+                });
+            });
+
+            uploadPanel.style.display = 'none';
+            boardPanel.style.display = 'flex';
+        }
+
+        function getCroppedCanvas(index) {
+            const instance = cropperInstances[index];
+            return instance.cropper.getCroppedCanvas({
+                width: instance.format.width,
+                height: instance.format.height,
+                imageSmoothingEnabled: true,
+                imageSmoothingQuality: 'high',
+            });
+        }
+
+        function downloadSingle(index) {
+            const canvas = getCroppedCanvas(index);
+            const format = cropperInstances[index].format;
+            const filename = `splitpix_${format.name.replace(/[^a-z0-9]/gi, '_').toLowerCase()}.jpg`;
+            
+            canvas.toBlob((blob) => {
+                saveAs(blob, filename);
+            }, 'image/jpeg', 0.95);
+        }
+
+        function downloadAll() {
+            const zip = new JSZip();
+            let processedCount = 0;
+
+            cropperInstances.forEach((instance, index) => {
+                const canvas = getCroppedCanvas(index);
+                const filename = `splitpix_${instance.format.name.replace(/[^a-z0-9]/gi, '_').toLowerCase()}.jpg`;
+                
+                canvas.toBlob((blob) => {
+                    zip.file(filename, blob);
+                    processedCount++;
+                    
+                    if (processedCount === cropperInstances.length) {
+                        zip.generateAsync({type:"blob"}).then(function(content) {
+                            saveAs(content, "SplitPix_All_Formats.zip");
+                        });
+                    }
+                }, 'image/jpeg', 0.95);
+            });
+        }
+
+        function resetBoard() {
+            // Destroy all cropper instances to free memory
+            cropperInstances.forEach(instance => {
+                instance.cropper.destroy();
+            });
+            
+            uploadPanel.style.display = 'block';
+            boardPanel.style.display = 'none';
+            fileInput.value = '';
+            currentImageSrc = null;
+        }
+    </script>
+</body>
+</html>
