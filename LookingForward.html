@@ -276,6 +276,8 @@
             <div data-target="ltx">LTX-VIDEO</div>
             <div data-target="lipsync">LIP SYNC</div>
             <div data-target="seedance">SEEDANCE 2.0</div>
+            <div data-target="seedream4">SEEDREAM 4.0</div>
+            <div data-target="multi-char">MULTI-CHARACTER</div>
             <div data-target="downloads">DOWNLOADS</div>
             <div data-target="motion-lab">MOTION LAB</div>
         </nav>
@@ -412,6 +414,57 @@
             </div>
         </section>
 
+        <!-- SEEDREAM 4.0 SECTION -->
+        <section id="seedream4">
+            <h2 class="section-title">SEEDREAM 4.0 (ADVANCED I2I)</h2>
+            <div class="main-grid">
+                <div class="display-box h-box" id="seedream-input-box">
+                    <button id="btn-upload-seedream" class="audio-input-btn" style="position: absolute; bottom: 20px; left: 10%; width: 80%; background: #8b5cf6; color: white;">UPLOAD SOURCE</button>
+                </div>
+                <div class="prompt-section">
+                    <h3 class="label-neon">SEEDREAM 4.0 PROMPT</h3>
+                    <textarea id="prompt-seedream" placeholder="Advanced prompt for Seedream 4.0..."></textarea>
+                    <div style="display: flex; align-items: center; gap: 15px; margin-top: 15px;">
+                        <span class="label-neon" style="font-size: 0.8rem;">RESOLUTION</span>
+                        <select style="flex: 1; background: rgba(0,0,0,0.4); border: 1px solid var(--glass-border); color: white; padding: 8px; border-radius: 8px;">
+                            <option>2048x2048 (1:1)</option>
+                            <option>1024x1024 (1:1)</option>
+                            <option>1920x1080 (16:9)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="display-box h-box" id="seedream-preview">
+                    <button id="btn-render-seedream" class="btn-action" style="position: absolute; bottom: 20px; left: 10%; width: 80%; background: #8b5cf6;">RENDER SEEDREAM 4.0</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- MULTI-CHARACTER SECTION -->
+        <section id="multi-char">
+            <h2 class="section-title">MULTI-CHARACTER GENERATOR</h2>
+            <div style="text-align: center; padding: 80px; background: var(--glass-bg); border-radius: 30px; border: 1px solid var(--glass-border);">
+                <h3 class="label-neon" style="font-size: 2rem; margin-bottom: 20px;">🎭 MULTI-ANGLE CHARACTER SYSTEM</h3>
+                <p style="color: #888; margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                    Generate multiple characters from different angles automatically. Perfect for character design sheets and animation production.
+                </p>
+                <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin: 40px 0;">
+                    <div style="background: rgba(139, 92, 246, 0.1); border: 1px solid rgba(139, 92, 246, 0.3); border-radius: 16px; padding: 20px;">
+                        <h4 style="color: #8b5cf6; margin-bottom: 10px;">👤 Front View</h4>
+                        <p style="font-size: 0.9rem; color: #888;">Primary character angle</p>
+                    </div>
+                    <div style="background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); border-radius: 16px; padding: 20px;">
+                        <h4 style="color: #38bdf8; margin-bottom: 10px;">↗️ 3/4 View</h4>
+                        <p style="font-size: 0.9rem; color: #888;">Dynamic perspective</p>
+                    </div>
+                    <div style="background: rgba(34, 197, 94, 0.1); border: 1px solid rgba(34, 197, 94, 0.3); border-radius: 16px; padding: 20px;">
+                        <h4 style="color: #22c55e; margin-bottom: 10px;">🔄 Side View</h4>
+                        <p style="font-size: 0.9rem; color: #888;">Profile perspective</p>
+                    </div>
+                </div>
+                <button class="btn-action" style="background: linear-gradient(135deg, #8b5cf6, #38bdf8);">LAUNCH MULTI-CHARACTER</button>
+            </div>
+        </section>
+
         <!-- DOWNLOADS SECTION -->
         <section id="downloads">
             <h2 class="section-title">SYSTEM WORKSPACES</h2>
@@ -465,7 +518,9 @@
             i2i: { image: "" },
             ltx: { image: "", audio: "" },
             lipsync: { image: "", audio: "" },
-            seedance: { start_image: "", end_image: "" }
+            seedance: { start_image: "", end_image: "" },
+            seedream4: { image: "" },
+            multiChar: { prompt: "" }
         };
 
         const statusEl = document.getElementById('comfy-status');
@@ -694,6 +749,7 @@
             setup('btn-upload-lipsync-audio', null, 'lipsync', 'audio');
             setup('btn-upload-seedance-start', 'seedance-start-box', 'seedance', 'image', 'start_image');
             setup('btn-upload-seedance-end', 'seedance-end-box', 'seedance', 'image', 'end_image');
+            setup('btn-upload-seedream', 'seedream-input-box', 'seedream4', 'image');
         }
 
         function setup(btnId, boxId, stateKey, fileType, stateSubKey = null) {
@@ -734,6 +790,7 @@
             document.getElementById('btn-render-ltx').onclick = () => sendPrompt('ltx');
             document.getElementById('btn-render-lipsync').onclick = () => sendPrompt('lipsync');
             document.getElementById('btn-render-seedance').onclick = () => sendPrompt('seedance');
+            document.getElementById('btn-render-seedream').onclick = () => sendPrompt('seedream4');
             
             document.getElementById('btn-install-flux').onclick = () => sendManagerAction("install_package", "FLUX_PACKAGE");
             document.getElementById('btn-install-seedance').onclick = () => sendManagerAction("install_package", "SEEDANCE_PACKAGE");
